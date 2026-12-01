@@ -1,0 +1,22 @@
+terms/index.html
+  s_2e39a57a524864::t_8bdd1e59ccf435 69
+  s_2e39a57a524864::t_9ecc4c25334ee8 43,46
+  s_2e39a57a524864::t_d727bc2db4a8ac 81
+  s_2e39a57a524864::t_62dd3ea4c4e3a7 45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5fb64f3a2486204235e8d2fb1c0254635a31dad0",
+  "prompts": {},
+  "sessions": {
+    "s_2e39a57a524864": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3bdf9d52-ddff-4602-a684-52e1ec4f5559",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "sarthakuwar <kuwarsarthak711@gmail.com>"
+    }
+  }
+}
