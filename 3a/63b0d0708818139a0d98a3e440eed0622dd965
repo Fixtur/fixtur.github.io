@@ -1,0 +1,21 @@
+index.html
+  s_0e98a4dfa64d80::t_d3077b5daa5e37 1-10
+terms/index.html
+  s_0e98a4dfa64d80::t_e8b98aef554bae 1-98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3a63b0d0708818139a0d98a3e440eed0622dd965",
+  "prompts": {},
+  "sessions": {
+    "s_0e98a4dfa64d80": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fcb67e59-4163-426c-923e-6c068122c60c",
+        "model": "unknown"
+      },
+      "human_author": "sarthakuwar <kuwarsarthak711@gmail.com>"
+    }
+  }
+}
