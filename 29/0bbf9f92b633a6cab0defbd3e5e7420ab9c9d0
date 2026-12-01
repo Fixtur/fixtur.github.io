@@ -1,0 +1,19 @@
+terms/index.html
+  s_2e39a57a524864::t_e001d2356d570c 93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "290bbf9f92b633a6cab0defbd3e5e7420ab9c9d0",
+  "prompts": {},
+  "sessions": {
+    "s_2e39a57a524864": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3bdf9d52-ddff-4602-a684-52e1ec4f5559",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "sarthakuwar <kuwarsarthak711@gmail.com>"
+    }
+  }
+}
